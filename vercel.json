@@ -1,1 +1,6 @@
-tead
+{
+  "framework": null,
+  "buildCommand": null,
+  "outputDirectory": "public",
+  "cleanUrls": false
+}
