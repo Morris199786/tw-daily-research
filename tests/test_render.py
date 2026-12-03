@@ -23,3 +23,12 @@ class TestRender(unittest.TestCase):
         import hashlib
         p=Path(__file__).resolve().parents[1]/"templates"/"2026-12-01.html"
         self.assertEqual(hashlib.sha1(p.read_bytes()).hexdigest(),"2106c371626072de5e50c9f4d0655b3ca5cc346f")
+
+    def test_december_2_broker_coverage(self):
+        import json
+        data = json.loads((render.ROOT / "research/2026-12-02.json").read_text())
+        index = data["broker_index"]
+        self.assertEqual(len({row["url"] for row in index}), 21)
+        self.assertEqual(sum("復盛應用" in row["name"] for row in index), 3)
+        self.assertEqual(len(data["brokers"]), 3)
+        self.assertTrue(all(row["url"] in {x["url"] for x in index} for row in data["brokers"]))

@@ -61,8 +61,8 @@ def story(r):
     paragraphs=''.join(f'<p class="expanded-research"><b>{esc(k)}｜</b>{esc(v)}</p>' for k,v in r["paragraphs"])
     return f'<article class="story"><div class="storytop"><span>{esc(r["source"])}</span><a href="{url(r["url"])}">來源 ↗</a></div><h3>{esc(r["title"])}<span>{esc(r["headline"])}</span></h3><div class="metrics two">{metrics}</div>{paragraphs}</article>'
 def research(id,n,title,rows,index,complete):
-    s=head(id,n,title,str(len(rows))+" 篇"+("" if complete else " · 暫選"))
-    unique={x["name"]:x for x in index}; entries=list(unique.values())
+    entries=list(index)
+    s=head(id,n,title,f"收錄 {len(entries)} 篇 · 精選 {len(rows)} 篇"+("" if complete else " · 暫選"))
     def chips(a):
         out='<div class="chips">'
         for x in a:
