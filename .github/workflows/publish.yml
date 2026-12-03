@@ -1,0 +1,81 @@
+name: Daily report publication
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'research/*.json'
+      - '.github/workflows/publish.yml'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: Report trading date (blank = template verification only)
+        required: false
+        type: string
+      publish:
+        description: Deploy and send LINE after validation
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: daily-report
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify exact original template
+        run: python scripts/bootstrap.py
+      - name: Check generator syntax
+        run: python -m py_compile scripts/bootstrap.py scripts/render.py
+      - name: Select trading date
+        id: date
+        env:
+          INPUT_DATE: ${{ inputs.date }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -eu
+          date="$INPUT_DATE"
+          if [ -z "$date" ] && [ -n "$BEFORE" ]; then
+            git fetch --depth=2 origin main
+            date=$(git diff --name-only "$BEFORE" HEAD -- research/ | grep -E '^research/[0-9]{4}-[0-9]{2}-[0-9]{2}\.json$' | sort | tail -1 | sed 's|research/||;s|\.json$||' || true)
+          fi
+          if [ -n "$date" ]; then
+            [[ "$date" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]
+          fi
+          echo "date=$date" >> "$GITHUB_OUTPUT"
+      - name: Generate and validate report
+        if: steps.date.outputs.date != ''
+        env:
+          REPORT_DATE: ${{ steps.date.outputs.date }}
+        run: python scripts/render.py "$REPORT_DATE"
+      - name: Preserve template and history
+        run: |
+          git config user.name "daily-report[bot]"
+          git config user.email "daily-report[bot]@users.noreply.github.com"
+          git add templates public
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive validated report files"
+            git push origin HEAD:main
+          fi
+      - name: Deploy existing Vercel project
+        if: steps.date.outputs.date != '' && (github.event_name == 'push' || inputs.publish == true)
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: team_MeGMAXZerNHAPJvTWSgtVfhQ
+          VERCEL_PROJECT_ID: prj_3MRGuZCAHMwtrFQ6rBSYDC4PH4hK
+        run: |
+          set -eu
+          test -n "$VERCEL_TOKEN" || { echo "Missing VERCEL_TOKEN"; exit 1; }
+          npx --yes vercel@latest deploy --prod --yes --token "$VERCEL_TOKEN"
+      - name: Verify production and push LINE
+        if: steps.date.outputs.date != '' && (github.event_name == 'push' || inputs.publish == true)
+        env:
+          REPORT_DATE: ${{ steps.date.outputs.date }}
+          LINE_REPORT_TOKEN: ${{ secrets.LINE_REPORT_TOKEN }}
+        run: python scripts/verify_and_push.py
