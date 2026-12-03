@@ -26,6 +26,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -42,7 +44,10 @@ jobs:
           set -eu
           date="$INPUT_DATE"
           if [ -z "$date" ] && [ -n "$BEFORE" ]; then
-            git fetch --depth=2 origin main
+            if ! git cat-file -e "$BEFORE^{commit}"; then
+              echo 'Missing previous commit; refusing to infer report date' >&2
+              exit 1
+            fi
             date=$(git diff --name-only "$BEFORE" HEAD -- research/ | grep -E '^research/[0-9]{4}-[0-9]{2}-[0-9]{2}\.json$' | sort | tail -1 | sed 's|research/||;s|\.json$||' || true)
           fi
           if [ -n "$date" ]; then
@@ -61,7 +66,13 @@ jobs:
           git add templates public
           if ! git diff --cached --quiet; then
             git commit -m "Archive validated report files"
-            git push origin HEAD:main
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then exit 0; fi
+              sleep 2
+            done
+            exit 1
           fi
       - name: Deploy existing Vercel project
         if: steps.date.outputs.date != '' && (github.event_name == 'push' || inputs.publish == true)
