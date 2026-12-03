@@ -31,6 +31,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Verify deployment credentials without publishing
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          LINE_REPORT_TOKEN: ${{ secrets.LINE_REPORT_TOKEN }}
+        run: |
+          set -eu
+          test -n "$VERCEL_TOKEN" || { echo "Missing VERCEL_TOKEN"; exit 1; }
+          test -n "$LINE_REPORT_TOKEN" || { echo "Missing LINE_REPORT_TOKEN"; exit 1; }
+          curl --fail --silent --show-error --output /dev/null -H "Authorization: Bearer $VERCEL_TOKEN" "https://api.vercel.com/v9/projects/prj_3MRGuZCAHMwtrFQ6rBSYDC4PH4hK?teamId=team_MeGMAXZerNHAPJvTWSgtVfhQ"
+          echo "Vercel project access verified; LINE secret present (delivery not tested)"
       - name: Verify exact original template
         run: python scripts/bootstrap.py
       - name: Check generator syntax
