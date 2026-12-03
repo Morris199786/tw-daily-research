@@ -1,0 +1,568 @@
+{
+  "date": "2026-12-02",
+  "review_complete": false,
+  "intro": "FZ14升至70.9分，維持紅燈，短線廣度回落。法人買超集中台積電、穩懋、華通；主動式ETF增持創意、台光電、旺矽。奇鋐ASIC水冷已出貨、穎崴高階測試產能擴充；中砂10月自結EPS 1.58元。",
+  "market": {
+    "date": "2026-12-02",
+    "model": "FZ14",
+    "score": 70.8916444444,
+    "level": 3,
+    "delta1": 2.9712888889,
+    "delta5": -9.3709155556,
+    "risk_note": "高度警戒",
+    "signal": "廣度改善",
+    "signal_note": "11/30 已觸發試單機會；12/2 未重複觸發",
+    "components": "外資 25 · 價格 20 · 廣度 13.89 · 警訊累積 12 · 期貨加減分 0。外資五日 Z-score 0.63；距120日高點 −17.20%；外資大台淨部位 −108,075口。紅燈解除門檻低於60分。",
+    "index": 41252.01,
+    "index_change": -288.03,
+    "index_pct": -0.69,
+    "otc": 310.92,
+    "otc_change": -6.54,
+    "otc_pct": -2.06,
+    "index5": 8.002476,
+    "index5_note": "11/25 基期 38,195.43",
+    "foreign": -2.67118057,
+    "foreign5": -430.61001846,
+    "pct20": 28.7438,
+    "pct60": 9.6661,
+    "pct20_note": "日減 6.69 pp · 五日增 23.11 pp",
+    "pct60_note": "日減 0.28 pp · 五日增 4.65 pp；165 / 1,707 檔 · 漲跌 409 / 1,428",
+    "breadth": [
+      {
+        "date": "2026-11-25",
+        "pct20": 5.6315,
+        "pct60": 5.0146
+      },
+      {
+        "date": "2026-11-26",
+        "pct20": 10.1362,
+        "pct60": 6.4177
+      },
+      {
+        "date": "2026-11-27",
+        "pct20": 12.2004,
+        "pct60": 7.0595
+      },
+      {
+        "date": "2026-11-30",
+        "pct20": 20.9493,
+        "pct60": 8.3528
+      },
+      {
+        "date": "2026-12-01",
+        "pct20": 35.4292,
+        "pct60": 9.9415
+      },
+      {
+        "date": "2026-12-02",
+        "pct20": 28.7438,
+        "pct60": 9.6661
+      }
+    ],
+    "margin": 5654.25395,
+    "margin_note": "日增 +3.61 億 · 五日相對加權 −7.40 pp",
+    "margin_split": "上市 4,341.80 億 · 上櫃 1,312.46 億",
+    "analysis": "FZ14升至70.9分，維持紅燈。20MA廣度五日改善23.11pp，但今日回落6.69pp；60MA仍低於10%。外資五日淨賣超430.61億，融資當日增加，未觸發去槓桿加速。"
+  },
+  "sector_window": "11/26–12/2",
+  "sectors": [
+    {
+      "name": "低軌衛星",
+      "pct": 37.95,
+      "members": "華通、昇達科、啟碁"
+    },
+    {
+      "name": "太陽能",
+      "pct": 24.87,
+      "members": "元晶、倉和、聯合再生"
+    },
+    {
+      "name": "光通訊元件／模組",
+      "pct": 23.36,
+      "members": ""
+    }
+  ],
+  "institutional": [
+    {
+      "code": "2330",
+      "name": "台積電",
+      "amount": 125.463954,
+      "shares": 5431340
+    },
+    {
+      "code": "3105",
+      "name": "穩懋",
+      "amount": 58.27246872,
+      "shares": 10331998
+    },
+    {
+      "code": "2313",
+      "name": "華通",
+      "amount": 40.94208542,
+      "shares": 18115967
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "amount": 29.6627254,
+      "shares": 464933
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "amount": 29.63904108,
+      "shares": 3905012
+    }
+  ],
+  "institutional_ratio": [
+    {
+      "code": "2355",
+      "name": "敬鵬",
+      "ratio": 3.88136648,
+      "amount": 10.768921292
+    },
+    {
+      "code": "7717",
+      "name": "萊德光電-KY",
+      "ratio": 3.28569522,
+      "amount": 5.61330944
+    },
+    {
+      "code": "3105",
+      "name": "穩懋",
+      "ratio": 2.43713465,
+      "amount": 58.27246872
+    },
+    {
+      "code": "5230",
+      "name": "雷笛克光學",
+      "ratio": 1.79043589,
+      "amount": 0.327123258
+    },
+    {
+      "code": "4916",
+      "name": "事欣科",
+      "ratio": 1.78627873,
+      "amount": 2.4159414
+    }
+  ],
+  "etf_coverage": "27 / 39 檔當日更新",
+  "etf": [
+    {
+      "code": "3443",
+      "name": "創意",
+      "amount": 12.5389547768,
+      "shares": 193000
+    },
+    {
+      "code": "2383",
+      "name": "台光電",
+      "amount": 11.19855400734,
+      "shares": 259000
+    },
+    {
+      "code": "6223",
+      "name": "旺矽",
+      "amount": 10.241469,
+      "shares": 210000
+    },
+    {
+      "code": "6515",
+      "name": "穎崴",
+      "amount": 7.14010094392,
+      "shares": 188000
+    },
+    {
+      "code": "3264",
+      "name": "欣銓",
+      "amount": 7.1064,
+      "shares": 4000000
+    }
+  ],
+  "financial": [
+    {
+      "title": "1560 中砂",
+      "source": "公開資訊觀測站｜12/2 自結公告",
+      "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&TYPEK=all&step=1&COMPANY_ID=1560&SPOKE_DATE=20261202&SPOKE_TIME=154106&SEQ_NO=1&skey=1560202612021",
+      "headline": "10月獲利年增逾一倍",
+      "metrics": [
+        [
+          "10月自結 EPS",
+          "1.58元"
+        ],
+        [
+          "10月營收",
+          "9.28億元"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "單月",
+          "營收9.27712億元，年增30.81%；稅前淨利3.03699億元，年增122.02%；歸母淨利2.40313億元，年增124.15%；EPS 1.58元，年增116.44%。"
+        ],
+        [
+          "單季",
+          "3Q26營收26.93673億元，年增28.81%；稅前淨利7.31707億元，年增75.49%；歸母淨利5.90405億元，年增79.76%；EPS 3.91元，年增74.55%。近四季EPS 13.61元。"
+        ],
+        [
+          "財務口徑",
+          "單月自結與單季財報分列，公告未列毛利率及營益率。"
+        ]
+      ]
+    },
+    {
+      "title": "2314 台揚",
+      "source": "公開資訊觀測站｜12/2 自結公告",
+      "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&TYPEK=all&step=1&COMPANY_ID=2314&SPOKE_DATE=20261202&SPOKE_TIME=144530&SEQ_NO=4&skey=2314202612024",
+      "headline": "10月營收年減88%，持續虧損",
+      "metrics": [
+        [
+          "10月自結 EPS",
+          "−0.88元"
+        ],
+        [
+          "10月營收",
+          "0.44億元"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "單月",
+          "營收0.44億元，年減88%；稅前及歸母淨損均約0.96億元，EPS −0.88元。"
+        ],
+        [
+          "單季",
+          "3Q26營收2.07億元，年減53%；稅前淨損2.40億元，歸母淨損2.84億元，EPS −3.00元。近四季EPS −6元。"
+        ],
+        [
+          "財務口徑",
+          "依原公告單季欄位，並非將10月EPS當第三季EPS。公告未列GM、OPM。"
+        ]
+      ]
+    }
+  ],
+  "memos": [
+    {
+      "title": "3017 奇鋐",
+      "source": "統一證券第四季論壇",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-186f18136c96d24e8ee2",
+      "headline": "ASIC水冷已出貨，雙面水冷板提高單櫃價值",
+      "metrics": [
+        [
+          "2027 水冷產能",
+          "ASIC占比高於GPU"
+        ],
+        [
+          "GPU雙面水冷",
+          "2H27預計導入"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "營運展望",
+          "管理層看好第四季營收及毛利率續升，ASIC水冷已開始出貨，自動化及組合改善支撐毛利率。目前ASIC與GPU水冷產能各約一半，按客戶需求預估，2027年ASIC占比將超越GPU，但未公布確切比例。"
+        ],
+        [
+          "產品升級",
+          "現有ASIC專案已採雙面水冷板，GPU下一代平台預計2027年下半年導入。VPD增加背面供電元件散熱需求，記憶體、DPU、網卡及光模組也逐步導入水冷，增加單櫃可供應內容。公司以72晶片機櫃舉例，散熱價值約7–10萬美元，涵蓋部件範圍尚未確認。"
+        ],
+        [
+          "擴產與風險",
+          "越南為非中國水冷擴產重心，部分客戶須支付10–20%預付款並承諾最低拉貨量。新平台仍須驗證、定版及良率爬升；同業也能開發雙面設計。太空散熱尚處研究，未有量產產品。"
+        ]
+      ]
+    },
+    {
+      "title": "6515 穎崴",
+      "source": "業務提供會議錄音",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-76297e2645316de59552",
+      "headline": "測試座加工產能翻倍，自製探針擴產",
+      "metrics": [
+        [
+          "2027 測試座加工",
+          "較2026年翻倍"
+        ],
+        [
+          "自製探針年產能",
+          "約2.6億支以上"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "產能",
+          "公司規劃2027年測試座加工產能較2026年增加一倍，自製探針年產能由不足8,000萬支提高至約2.6億多支。提高自製率可改善供應彈性，探針卡則增加毛利率較高的Cobra專案。"
+        ],
+        [
+          "產品與需求",
+          "高階測試座與探針是成長重點；CPU大案主要於第三季出完，因此第四季探針卡占比低於前三季。CPO已有數十件專案進行，但目前營收貢獻有限，不能視為已量產的大額訂單。"
+        ],
+        [
+          "風險",
+          "專案能見度涵蓋2027年，部分延伸至2028年，客戶仍採分批、接近交期下單，全年訂單數量尚未確定。觀察設備開出、良率、自製率及客戶驗證進度。"
+        ]
+      ]
+    },
+    {
+      "title": "8299 群聯",
+      "source": "統一投顧（統一論壇）",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-df9d11dc14f898854587",
+      "headline": "大客戶需求三倍，庫存紅利消退",
+      "metrics": [
+        [
+          "2027 大客戶需求",
+          "約2026年3倍"
+        ],
+        [
+          "2027E EPS",
+          "336.5元"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "供需",
+          "AI伺服器及CSP支撐儲存需求，PC、手機與零售通路受記憶體漲價壓抑。公司預期2027年NAND供給較2026年更緊，多家大客戶提出的需求達2026年三倍。"
+        ],
+        [
+          "出貨",
+          "群聯預期能取得更多原廠配額，帶動營收成長；客戶需求不等於實際訂單或出貨，產業總供給仍是主要限制。"
+        ],
+        [
+          "財測及風險",
+          "統一預估2026／27年EPS 442.0／336.5元，年減約23.9%，維持中性。低價庫存效益逐步消退，2027年第一季NAND合約價跌勢能否止住仍待觀察。"
+        ]
+      ]
+    }
+  ],
+  "brokers": [
+    {
+      "title": "2383 台光電",
+      "source": "廣發證券",
+      "url": "https://drive.google.com/file/d/1XSXWyt3c9xGNv18raTDBeAGVIECKpF9j/view",
+      "headline": "TPU載板CCL通過驗證，財測上修",
+      "metrics": [
+        [
+          "2027E EPS",
+          "297.19元"
+        ],
+        [
+          "目標價（上修）",
+          "5,950元"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "需求與市占",
+          "廣發估2027／28年全球AI資料中心CCL市場89／127億美元，台光電市占可逾六成。NVIDIA M8市占回升，4Q26 M7以上產品比重估近80%；Google TPU CCL市占約70%，每月出貨逾100萬張，券商估TPU出貨由2026年400萬顆增至2027年830萬顆。"
+        ],
+        [
+          "財測與估值",
+          "上修2026／27／28 EPS至135.21／297.19／408.98元；2027營收估3,843.98億元，年增79.2%，毛利率40.8%，營益率36.0%。維持買進，採2027年20倍PE，目標價上調至5,950元，前次目標價未揭露。"
+        ],
+        [
+          "產品與風險",
+          "Google TPU載板用CCL已通過三家載板廠驗證並小量出貨，券商估2Q27量產。M10已送交PCB廠驗證，Feynman採用仍屬預期；PTFE技術相對落後。觀察需求、市占及新材料認證。"
+        ]
+      ]
+    },
+    {
+      "title": "3711 日月光投控",
+      "source": "華南投顧",
+      "url": "https://drive.google.com/file/d/1M5pvhAMzsRylXKcwhXy0_CG9_5kg-fhM/view",
+      "headline": "先進封裝擴產，LEAP營收展望提高",
+      "metrics": [
+        [
+          "2027E EPS",
+          "33.32元"
+        ],
+        [
+          "目標價",
+          "733元"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "先進封裝",
+          "華南報告指出LEAP營收2026年估35億美元，2027年估75億美元，先前預估70億美元；FOCoS第四季約3億美元。資本支出預估由105億美元提高至115億美元，先進封裝需求推動投資。"
+        ],
+        [
+          "財測",
+          "2026／27年營收估8,719.7／11,073.3億元，EPS 21.25／33.32元，毛利率21.8／25.0%，營益率12.7／16.6%。第四季營收展望季增6–8%，毛利率23–24%。"
+        ],
+        [
+          "估值與風險",
+          "華南強力買進，目標價733元。先進封裝占比上升及產能利用率改善為獲利主要動能，仍須觀察客戶拉貨、資本支出轉為產出及折舊壓力。"
+        ]
+      ]
+    },
+    {
+      "title": "7734 印能科技",
+      "source": "台新投顧",
+      "url": "https://drive.google.com/file/d/1rjXIa4I5efi9k3a5xwYw815HaY7Om7ox/view",
+      "headline": "先進封裝設備提前拉貨，但目標價下修",
+      "metrics": [
+        [
+          "2027E EPS",
+          "101元"
+        ],
+        [
+          "目標價",
+          "3,800 → 2,000元"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "營運",
+          "3Q26營收11.14億元，年增56.2%，毛利率65.53%，EPS 18.74元。OSAT原訂2027年交付的部分設備訂單提前至2Q27前，顯示封裝擴產與拉貨節奏加快。"
+        ],
+        [
+          "產品",
+          "第二代設備占比約80–85%，WSAS預計4Q26至1Q27推進，較大型PLP機會主要在2028年。新設備仍須客戶認證及交付，不能把全部潛在需求直接算成已確定營收。"
+        ],
+        [
+          "財測與估值",
+          "台新估2026／27 EPS為68／101元，維持買進但目標價由3,800降至2,000元。觀察先進封裝資本支出、驗收認列及估值收縮風險。"
+        ]
+      ]
+    }
+  ],
+  "memo_index": [
+    {
+      "name": "昕力資*",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-ecb85cf58e40aa6dd76a"
+    },
+    {
+      "name": "群聯",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-df9d11dc14f898854587"
+    },
+    {
+      "name": "茂林-KY",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-c77443d672826f895a19"
+    },
+    {
+      "name": "大甲",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-c73bc26da5114bac54d2"
+    },
+    {
+      "name": "喬山",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-c4da3ea952c76e9c9c95"
+    },
+    {
+      "name": "信錦",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-bdbb4c16d7e63df0d6f6"
+    },
+    {
+      "name": "新日興",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-b529414d8a3462dec9bd"
+    },
+    {
+      "name": "捷立康",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-af61b5a04783a4a93534"
+    },
+    {
+      "name": "盟立",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-a4b3a50c80054910148f"
+    },
+    {
+      "name": "友訊",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-8d1255147f253039325e"
+    },
+    {
+      "name": "意藍",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-8aab5984ad3b48a685d2"
+    },
+    {
+      "name": "新光鋼",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-861df207aea8316880ab"
+    },
+    {
+      "name": "保瑞",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-7d1f4ee6843c857037ea"
+    },
+    {
+      "name": "穎崴",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-76297e2645316de59552"
+    },
+    {
+      "name": "(產業)台灣房市2027展望(信義房屋演講)",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-58bb39d558384c5660de"
+    },
+    {
+      "name": "岱宇",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-4d9751d8e9c5749caf2e"
+    },
+    {
+      "name": "洋華",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-4544b8525f06b7817769"
+    },
+    {
+      "name": "富邦金",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-422c8494630c18be017a"
+    },
+    {
+      "name": "益安",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-371fba861d0544500811"
+    },
+    {
+      "name": "饗賓",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-363c3c638917e1d76f30"
+    },
+    {
+      "name": "奇鋐",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-186f18136c96d24e8ee2"
+    },
+    {
+      "name": "威強電",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=line-1193264a8c88d4a4fef4"
+    }
+  ],
+  "broker_index": [
+    {
+      "name": "台光電",
+      "url": "https://drive.google.com/file/d/1XSXWyt3c9xGNv18raTDBeAGVIECKpF9j/view"
+    },
+    {
+      "name": "日月光投控",
+      "url": "https://drive.google.com/file/d/1M5pvhAMzsRylXKcwhXy0_CG9_5kg-fhM/view"
+    },
+    {
+      "name": "印能科技",
+      "url": "https://drive.google.com/file/d/1rjXIa4I5efi9k3a5xwYw815HaY7Om7ox/view"
+    },
+    {
+      "name": "技嘉",
+      "url": "https://raw.githubusercontent.com/Morris199786/tw-market-monitor/main/data/research_shards/2026-12-000-efba13cfea47.json#id=1qTK_FB2znr46espRyHX5grcsNcsMvp_P"
+    },
+    {
+      "name": "復盛應用",
+      "url": "https://drive.google.com/file/d/1xY0SVtkOX8cUoPepNO3IdykyLfsNKFQr/view"
+    },
+    {
+      "name": "晶心科",
+      "url": "https://drive.google.com/file/d/1pyf1qf0Mm4OzcYd5m4mNqgRk4YNEbKpZ/view"
+    },
+    {
+      "name": "弘塑",
+      "url": "https://drive.google.com/file/d/1j-lhplfV8_HN580VLtV9BeyRMMU8pAfV/view"
+    },
+    {
+      "name": "威健",
+      "url": "https://drive.google.com/file/d/17mek3CHUqupa9x8T_GNTUvCNcBS1CGb_/view"
+    },
+    {
+      "name": "台塑化",
+      "url": "https://drive.google.com/file/d/18lwzZeMuxs1zERjzzkkXmQoBn2coY1Ad/view"
+    },
+    {
+      "name": "聯詠",
+      "url": "https://drive.google.com/file/d/1FPBSysaCFqRxDN0jj_OJSe8QgovffQA3/view"
+    },
+    {
+      "name": "中信金",
+      "url": "https://drive.google.com/file/d/1TR0ptz8ygSigW_sD926GuKdTfPfBZPFn/view"
+    },
+    {
+      "name": "兆豐金",
+      "url": "https://drive.google.com/file/d/1YdC8b6cJ0FQXdeW5s1hokxk78fOcK3G5/view"
+    }
+  ]
+}
