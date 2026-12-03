@@ -1,0 +1,338 @@
+{
+  "trading_date": "2026-12-02",
+  "verification": "同一對話手動觸發排程的原文可讀性核對",
+  "source_commit": "0b14b80850c70b9ed02e43d4b7ce134e7d604249",
+  "brokers": [
+    {
+      "id": "1Zn17OAkbfL5wAhNFgHw2hRbpLlwrFd35",
+      "name": "華南投顧-7781-昕力資-Memo-20261201",
+      "method": "website saved original",
+      "chars": 4552,
+      "requests": 1
+    },
+    {
+      "id": "1J5DGui8ATAnfBNonW1r_YXdbcMNyx1Ru",
+      "name": "華南投顧-7686-捷立康-Memo-20261201",
+      "method": "website saved original",
+      "chars": 3106,
+      "requests": 1
+    },
+    {
+      "id": "1xY0SVtkOX8cUoPepNO3IdykyLfsNKFQr",
+      "name": "華南投顧-6670-復盛應用-1151202",
+      "method": "website saved original",
+      "chars": 16276,
+      "requests": 1
+    },
+    {
+      "id": "1pyf1qf0Mm4OzcYd5m4mNqgRk4YNEbKpZ",
+      "name": "華南投顧-6533-晶心科-1151202",
+      "method": "website saved original",
+      "chars": 17132,
+      "requests": 1
+    },
+    {
+      "id": "1M5pvhAMzsRylXKcwhXy0_CG9_5kg-fhM",
+      "name": "華南投顧-3711-日月光投控-1151202",
+      "method": "website saved original",
+      "chars": 16777,
+      "requests": 1
+    },
+    {
+      "id": "1rsSjHMNvT6BFsZMwF9EPxlZRmAlGa2rt",
+      "name": "華南投顧-3622-洋華-Memo-20261201",
+      "method": "website saved original",
+      "chars": 3429,
+      "requests": 1
+    },
+    {
+      "id": "1j-lhplfV8_HN580VLtV9BeyRMMU8pAfV",
+      "name": "華南投顧-3131-弘塑-1151201",
+      "method": "website saved original",
+      "chars": 15620,
+      "requests": 1
+    },
+    {
+      "id": "17mek3CHUqupa9x8T_GNTUvCNcBS1CGb_",
+      "name": "華南投顧-3033-威健-1151202",
+      "method": "website saved original",
+      "chars": 17774,
+      "requests": 1
+    },
+    {
+      "id": "1F3Oy80b1oJlosu3I-DZbwz8YPS9JQSwt",
+      "name": "華南投顧-2464-盟立-Memo-20261201",
+      "method": "website saved original",
+      "chars": 2575,
+      "requests": 1
+    },
+    {
+      "id": "1N7dajzBVusAm4ve7IM8vw2yFqqcdLwD7",
+      "name": "復盛應用(6670)-20261202-速報-台新投顧",
+      "method": "website saved original",
+      "chars": 5885,
+      "requests": 1
+    },
+    {
+      "id": "18lwzZeMuxs1zERjzzkkXmQoBn2coY1Ad",
+      "name": "台塑化(6505)-20261202-速報-台新投顧",
+      "method": "website saved original",
+      "chars": 6099,
+      "requests": 1
+    },
+    {
+      "id": "1FPBSysaCFqRxDN0jj_OJSe8QgovffQA3",
+      "name": "【國泰證期研究部】聯詠(3034 TT)-中立(+6.7%)-成本壓力大，壓抑毛利率表現-20261202",
+      "method": "website saved original",
+      "chars": 22301,
+      "requests": 1
+    },
+    {
+      "id": "1zNb7GabImo5uw8ZHDmTPJFnKpL5z6nZb",
+      "name": "7876｜重點整理",
+      "method": "website saved original",
+      "chars": 14894,
+      "requests": 1
+    },
+    {
+      "id": "1XSXWyt3c9xGNv18raTDBeAGVIECKpF9j",
+      "name": "GF - EMC update",
+      "method": "website saved original",
+      "chars": 27028,
+      "requests": 2
+    },
+    {
+      "id": "1TR0ptz8ygSigW_sD926GuKdTfPfBZPFn",
+      "name": "中信金（2891）｜個股研究",
+      "method": "website saved original",
+      "chars": 27934,
+      "requests": 2
+    },
+    {
+      "id": "1nbikFyL9qIQLSPBFNN3EAPbX_Z36drUw",
+      "name": "CF6670_復盛_12022026",
+      "method": "website saved original",
+      "chars": 23236,
+      "requests": 1
+    },
+    {
+      "id": "1rjXIa4I5efi9k3a5xwYw815HaY7Om7ox",
+      "name": "7734印能科技20261202-台新投顧報告",
+      "method": "website saved original",
+      "chars": 16792,
+      "requests": 1
+    },
+    {
+      "id": "1lYMhoxR6yiEJ9yD9syryiJ8NVgPph-QA",
+      "name": "3131弘塑20261202-台新投顧報告",
+      "method": "website saved original",
+      "chars": 16960,
+      "requests": 1
+    },
+    {
+      "id": "1YdC8b6cJ0FQXdeW5s1hokxk78fOcK3G5",
+      "name": "2886兆豐金20261202-台新投顧報告",
+      "method": "website saved original",
+      "chars": 7788,
+      "requests": 1
+    },
+    {
+      "id": "1qTK_FB2znr46espRyHX5grcsNcsMvp_P",
+      "name": "技嘉：馬來西亞曝險有限",
+      "method": "site-linked Drive PDF",
+      "chars": 44319,
+      "requests": 1
+    },
+    {
+      "id": "1eM9gIh9g4B76_ZXHPC5cvhyYZmgqcMgB",
+      "name": "Kyber Galaxy AI Infrastructure Supply Chain Beneficiaries",
+      "method": "site-linked Drive PDF",
+      "chars": 43337,
+      "requests": 1
+    }
+  ],
+  "memos": [
+    {
+      "id": "line-ecb85cf58e40aa6dd76a",
+      "name": "昕力資*",
+      "chars": 2881,
+      "part_lengths": [
+        2881
+      ]
+    },
+    {
+      "id": "line-df9d11dc14f898854587",
+      "name": "群聯",
+      "chars": 2866,
+      "part_lengths": [
+        2866
+      ]
+    },
+    {
+      "id": "line-c77443d672826f895a19",
+      "name": "茂林-KY",
+      "chars": 1024,
+      "part_lengths": [
+        1024
+      ]
+    },
+    {
+      "id": "line-c73bc26da5114bac54d2",
+      "name": "大甲",
+      "chars": 2877,
+      "part_lengths": [
+        2877
+      ]
+    },
+    {
+      "id": "line-c4da3ea952c76e9c9c95",
+      "name": "喬山",
+      "chars": 3492,
+      "part_lengths": [
+        3492
+      ]
+    },
+    {
+      "id": "line-bdbb4c16d7e63df0d6f6",
+      "name": "信錦",
+      "chars": 5506,
+      "part_lengths": [
+        5506
+      ]
+    },
+    {
+      "id": "line-b529414d8a3462dec9bd",
+      "name": "新日興",
+      "chars": 63217,
+      "part_lengths": [
+        45000,
+        18217
+      ]
+    },
+    {
+      "id": "line-af61b5a04783a4a93534",
+      "name": "捷立康",
+      "chars": 1938,
+      "part_lengths": [
+        1938
+      ]
+    },
+    {
+      "id": "line-a4b3a50c80054910148f",
+      "name": "盟立",
+      "chars": 1769,
+      "part_lengths": [
+        1769
+      ]
+    },
+    {
+      "id": "line-8d1255147f253039325e",
+      "name": "友訊",
+      "chars": 2681,
+      "part_lengths": [
+        2681
+      ]
+    },
+    {
+      "id": "line-8aab5984ad3b48a685d2",
+      "name": "意藍",
+      "chars": 2384,
+      "part_lengths": [
+        2384
+      ]
+    },
+    {
+      "id": "line-861df207aea8316880ab",
+      "name": "新光鋼",
+      "chars": 4026,
+      "part_lengths": [
+        4026
+      ]
+    },
+    {
+      "id": "line-7d1f4ee6843c857037ea",
+      "name": "保瑞",
+      "chars": 71288,
+      "part_lengths": [
+        45000,
+        26288
+      ]
+    },
+    {
+      "id": "line-76297e2645316de59552",
+      "name": "穎崴",
+      "chars": 59051,
+      "part_lengths": [
+        45000,
+        14051
+      ]
+    },
+    {
+      "id": "line-58bb39d558384c5660de",
+      "name": "(產業)台灣房市2027展望(信義房屋演講)",
+      "chars": 1769,
+      "part_lengths": [
+        1769
+      ]
+    },
+    {
+      "id": "line-4d9751d8e9c5749caf2e",
+      "name": "岱宇",
+      "chars": 10654,
+      "part_lengths": [
+        10654
+      ]
+    },
+    {
+      "id": "line-4544b8525f06b7817769",
+      "name": "洋華",
+      "chars": 1881,
+      "part_lengths": [
+        1881
+      ]
+    },
+    {
+      "id": "line-422c8494630c18be017a",
+      "name": "富邦金",
+      "chars": 8264,
+      "part_lengths": [
+        8264
+      ]
+    },
+    {
+      "id": "line-371fba861d0544500811",
+      "name": "益安",
+      "chars": 1820,
+      "part_lengths": [
+        1820
+      ]
+    },
+    {
+      "id": "line-363c3c638917e1d76f30",
+      "name": "饗賓",
+      "chars": 122944,
+      "part_lengths": [
+        45000,
+        45000,
+        32944
+      ]
+    },
+    {
+      "id": "line-186f18136c96d24e8ee2",
+      "name": "奇鋐",
+      "chars": 53067,
+      "part_lengths": [
+        45000,
+        8067
+      ]
+    },
+    {
+      "id": "line-1193264a8c88d4a4fef4",
+      "name": "威強電",
+      "chars": 2331,
+      "part_lengths": [
+        2331
+      ]
+    }
+  ]
+}
