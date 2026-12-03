@@ -22,6 +22,26 @@ def chart(rows,key):
     points=" ".join(f"{5+310*i/(len(vals)-1):.2f},{y:.2f}" for i,y in enumerate(ys))
     lines="".join(f'<line stroke="#293647" stroke-width=".8" x1="5" x2="315" y1="{y}" y2="{y}"/>' for y in (8,22,36,50,64))
     return f'<svg aria-label="實際交易日市場廣度" role="img" viewBox="0 0 320 84">{lines}<polyline fill="none" points="{points}" stroke="#8ebadf" stroke-linejoin="round" stroke-width="2.4"/><circle cx="315" cy="{ys[-1]:.2f}" fill="#8ebadf" r="3"/><text fill="#9caabb" font-size="11" x="5" y="80">{esc(vals[0][0][5:])}</text><text fill="#9caabb" font-size="11" text-anchor="end" x="315" y="80">{esc(vals[-1][0][5:])}</text><text fill="#9caabb" font-size="9" x="5" y="7">{maximum:g}%</text><text fill="#9caabb" font-size="9" x="5" y="62">0%</text></svg>'
+def futures_panel(m):
+    f=m.get("futures")
+    if not f: return ''
+    if f.get("date")!=m["date"] or f.get("net") is None:
+        return '<div class="futurespanel"><b>外資期貨 · 大台 TX</b><p class="note">當日資料尚未取得，不沿用舊數值。</p></div>'
+    def change(k,label):
+        v=f.get(k)
+        if v is None:return f'<div><small>{label}</small><b>—</b></div>'
+        desc="淨部位增加" if v>0 else "淨部位減少" if v<0 else "持平"
+        return f'<div><small>{label}</small><b class="ft-{"better" if v>0 else "worse" if v<0 else "flat"}">{signed(v,0)} 口</b><small>{desc}</small></div>'
+    rows=f.get("history",[])
+    vals=[(r["date"],num(r["net"])) for r in rows if r.get("net") is not None]
+    graph=""
+    if len(vals)>=2 and len(vals)==len(rows):
+        lo=min(v for _,v in vals);hi=max(v for _,v in vals);span=max(1,hi-lo)
+        pts=" ".join(f"{8+304*i/(len(vals)-1):.2f},{12+44*(hi-v)/span:.2f}" for i,(_,v) in enumerate(vals))
+        graph=f'<svg viewBox="0 0 320 82" role="img" aria-label="外資期貨淨部位走勢"><path d="M8 12H312 M8 34H312 M8 56H312" stroke="#293647" fill="none"/><polyline points="{pts}" fill="none" stroke="#8ebadf" stroke-width="2.2"/><text x="8" y="78" fill="#9caabb" font-size="11">{esc(vals[0][0][5:])}</text><text x="312" y="78" text-anchor="end" fill="#9caabb" font-size="11">{esc(vals[-1][0][5:])}</text></svg>'
+    adj=f.get("adjustment")
+    adjtext="未納入／資料不足" if adj is None else signed(adj,0)+" 分"
+    return '<div class="futurespanel"><div class="fthead"><b>外資期貨 · 大台 TX</b><small>'+esc(f["date"][5:])+'</small></div><div class="ftmain"><small>未平倉淨部位</small><strong class="ft-'+("worse" if f["net"]<0 else "better" if f["net"]>0 else "flat")+'">'+signed(f["net"],0)+' 口</strong></div><div class="ftgrid">'+change("delta1","單日變化")+change("delta5","五日變化")+'</div>'+graph+'<div class="fthead"><small>FZ14 期貨分數調整</small><b>'+esc(adjtext)+'</b></div><small>多單減空單 · 不含小台及微台</small></div>'
 def market(m,day):
     score=num(m["score"]); level=int(m["level"])
     if level not in range(4): raise ValueError("Invalid signal")
@@ -35,7 +55,7 @@ def market(m,day):
     for k,label in (("pct20","上市櫃站上20MA"),("pct60","上市櫃站上60MA")):
         grid+=item(label,fmt(m[k])+"%",esc(m[k+"_note"]),chart(rows,k))
     grid+=item("上市櫃合計融資",fmt(m["margin"])+" 億",esc(m["margin_note"]),f'<small>{esc(m["margin_split"])}</small>')
-    return head("s1",1,"台股大盤觀測",day+" 收盤")+risk+hero+'<div class="marketgrid">'+grid+'</div><div class="analysis">'+esc(m["analysis"])+'</div></section>'
+    return head("s1",1,"台股大盤觀測",day+" 收盤")+risk+hero+'<div class="marketgrid">'+grid+'</div>'+futures_panel(m)+'<div class="analysis">'+esc(m["analysis"])+'</div></section>'
 def sectors(data,benchmark,window):
     scale=max([1,abs(benchmark)]+[abs(num(r["pct"])) for r in data])*1.05
     s=head("s2",2,"近五日強勢族群 TOP 3",window)+f'<div class="label">族群報酬 · 基準線為加權 {signed(benchmark)}%</div>'
@@ -109,6 +129,7 @@ def render(date):
     t=replace_once(t,r'<div class="intro">.*?</div>',f'<div class="intro"><b>今日重點</b><p>{esc(d["intro"])}</p></div>')
     t=replace_once(t,r'<section id="s1">.*?</section>.*?<section id="s5">.*?</section>',"".join(sections))
     t=replace_once(t,r"<footer>.*?</footer>",f'<footer><small>{short} 盤後回顧</small></footer>')
+    t=t.replace("</head>",'<style>.futurespanel{margin:12px 0;padding:12px 0;border-top:1px solid #293647;border-bottom:1px solid #293647}.fthead{display:flex;justify-content:space-between;align-items:center;gap:8px}.ftmain{display:grid;gap:3px;margin:9px 0}.ftmain strong{font-size:24px}.ftgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ftgrid>div{display:grid;gap:3px}.futurespanel svg{width:100%;max-height:110px;margin:6px 0}.futurespanel small{color:#9caabb}.ft-better{color:#65bfa0}.ft-worse{color:#e88991}</style></head>',1)
     if financial:t=t.replace("</head>",'<style>#financial{--accent:var(--cyan)}</style></head>',1)
     t=t.replace("</head>",'<style>.summarychip{font:inherit;font-size:12px;line-height:1.45;color:var(--text);background:#182432;border:0;border-radius:4px;padding:3px 7px;cursor:pointer}.summarychip[aria-expanded="true"]{background:#29394b;color:var(--accent)}.index-summary{margin:9px 0;padding:12px;border-left:2px solid var(--accent);background:var(--panel);border-radius:4px;font-size:13px;line-height:1.65}.index-summary[hidden]{display:none}.index-summary h3{margin:0 0 6px;color:var(--accent)}.index-summary p{margin:7px 0}.index-summary a{color:var(--accent)}</style></head>',1)
     t=t.replace("</body>",'<script>document.addEventListener("click",function(e){var b=e.target.closest("[data-summary]");if(!b)return;var p=document.getElementById(b.dataset.summary);if(!p)return;var open=p.hidden;var group=b.closest(".companyindex");group.querySelectorAll(".index-summary").forEach(function(x){x.hidden=true});group.querySelectorAll("[data-summary]").forEach(function(x){x.setAttribute("aria-expanded","false")});p.hidden=!open;b.setAttribute("aria-expanded",String(open));});</script></body>',1)
