@@ -63,7 +63,18 @@ def story(r):
 def research(id,n,title,rows,index,complete):
     s=head(id,n,title,str(len(rows))+" 篇"+("" if complete else " · 暫選"))
     unique={x["name"]:x for x in index}; entries=list(unique.values())
-    chips=lambda a:'<div class="chips">'+''.join(f'<a href="{url(x["url"])}" rel="noopener" target="_blank">{esc(x["name"])}</a>' for x in a)+'</div>'
+    def chips(a):
+        out='<div class="chips">'
+        for x in a:
+            key=id+"-summary-"+str(entries.index(x))
+            out+=f'<button type="button" class="summarychip" aria-controls="{key}" aria-expanded="false" data-summary="{key}">{esc(x["name"])}</button>'
+        out+='</div>'
+        for x in a:
+            key=id+"-summary-"+str(entries.index(x))
+            summary=x.get("summary",[])
+            if isinstance(summary,str): summary=[summary]
+            out+=f'<div class="index-summary" id="{key}" hidden><h3>{esc(x["name"])}</h3>'+''.join(f'<p>{esc(v)}</p>' for v in summary)+f'<a href="{url(x["url"])}" rel="noopener" target="_blank">網站原始研究資料 ↗</a></div>'
+        return out
     s+=f'<div class="companyindex"><div class="indexlabel">當日研究索引 <small>{len(entries)} 項</small></div>'+chips(entries[:8])
     if len(entries)>8:s+=f'<details><summary>展開其餘{len(entries)-8}項</summary>'+chips(entries[8:])+'</details>'
     s+='</div>'
@@ -99,6 +110,8 @@ def render(date):
     t=replace_once(t,r'<section id="s1">.*?</section>.*?<section id="s5">.*?</section>',"".join(sections))
     t=replace_once(t,r"<footer>.*?</footer>",f'<footer><small>{short} 盤後回顧</small></footer>')
     if financial:t=t.replace("</head>",'<style>#financial{--accent:var(--cyan)}</style></head>',1)
+    t=t.replace("</head>",'<style>.summarychip{font:inherit;font-size:12px;line-height:1.45;color:var(--text);background:#182432;border:0;border-radius:4px;padding:3px 7px;cursor:pointer}.summarychip[aria-expanded="true"]{background:#29394b;color:var(--accent)}.index-summary{margin:9px 0;padding:12px;border-left:2px solid var(--accent);background:var(--panel);border-radius:4px;font-size:13px;line-height:1.65}.index-summary[hidden]{display:none}.index-summary h3{margin:0 0 6px;color:var(--accent)}.index-summary p{margin:7px 0}.index-summary a{color:var(--accent)}</style></head>',1)
+    t=t.replace("</body>",'<script>document.addEventListener("click",function(e){var b=e.target.closest("[data-summary]");if(!b)return;var p=document.getElementById(b.dataset.summary);if(!p)return;var open=p.hidden;var group=b.closest(".companyindex");group.querySelectorAll(".index-summary").forEach(function(x){x.hidden=true});group.querySelectorAll("[data-summary]").forEach(function(x){x.setAttribute("aria-expanded","false")});p.hidden=!open;b.setAttribute("aria-expanded",String(open));});</script></body>',1)
     out=ROOT/"public"/"reports"/(date+".html");out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text(t,encoding="utf-8")
     index=ROOT/"public"/"index.html"
